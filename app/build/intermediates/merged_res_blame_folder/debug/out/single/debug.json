@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_item_schedule_event.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\item_schedule_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_item_parking_zone.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\item_parking_zone.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\color_nav_selector.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\color\\nav_selector.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_fragment_parking.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\fragment_parking.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_fragment_schedule.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\fragment_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_item_cultural_story.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\item_cultural_story.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_fragment_lost_found.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\fragment_lost_found.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_item_lost_found.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\item_lost_found.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_dialog_add_lost_found.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\dialog_add_lost_found.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\layout_fragment_cultural.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\layout\\fragment_cultural.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.jatre.nammapride.app-merged_res-51:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.jatre.nammapride.app-main-53:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-merged_res-51:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\VSR\\.gradle\\daemon\\8.0\\com.jatre.nammapride.app-main-53:\\mipmap-xxhdpi\\ic_launcher.xml"
+    }
+]

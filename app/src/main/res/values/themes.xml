@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.JatreNammaPride" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/saffron_primary</item>
+        <item name="colorPrimaryVariant">@color/saffron_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gold_accent</item>
+        <item name="colorSecondaryVariant">@color/saffron_light</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/saffron_dark</item>
+        <item name="android:windowBackground">@color/background_main</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.JatreNammaPride.Splash" parent="Theme.JatreNammaPride">
+        <item name="android:statusBarColor">@color/saffron_primary</item>
+        <item name="android:windowBackground">@color/saffron_primary</item>
+    </style>
+
+</resources>

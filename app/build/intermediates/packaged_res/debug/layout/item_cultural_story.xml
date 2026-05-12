@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="@color/card_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvStoryEmoji"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:textSize="36sp"
+                android:gravity="center"
+                android:background="@color/cream_bg"
+                android:text="🛕" />
+
+            <TextView
+                android:id="@+id/tvStoryTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStoryText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:lineSpacingMultiplier="1.5"
+            android:layout_marginTop="12dp" />
+
+        <!-- Expandable Legend -->
+        <TextView
+            android:id="@+id/tvLegendLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📖 The Legend"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_cultural"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvLegendText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:lineSpacingMultiplier="1.5"
+            android:layout_marginTop="6dp"
+            android:background="@color/cream_bg"
+            android:padding="10dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvReadMore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="▼ Read the Legend"
+            android:textSize="13sp"
+            android:textColor="@color/saffron_primary"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:padding="4dp" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

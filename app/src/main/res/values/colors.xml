@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Festive Palette -->
+    <color name="saffron_primary">#E87722</color>
+    <color name="saffron_dark">#C25E0A</color>
+    <color name="saffron_light">#FFA94D</color>
+    <color name="gold_accent">#F5C842</color>
+    <color name="maroon_primary">#8B1A1A</color>
+    <color name="green_safe">#2E7D32</color>
+    <color name="purple_cultural">#6A1B9A</color>
+
+    <!-- Background Colors -->
+    <color name="background_main">#FFF8F0</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="cream_light">#FFE8C8</color>
+    <color name="cream_bg">#FFF3E0</color>
+    <color name="ongoing_bg">#FFF3CD</color>
+    <color name="safety_banner_bg">#FFF8E1</color>
+
+    <!-- Category Colors -->
+    <color name="category_religious">#C62828</color>
+    <color name="category_cultural">#6A1B9A</color>
+    <color name="category_sports">#1565C0</color>
+    <color name="category_fair">#2E7D32</color>
+
+    <!-- Status Colors -->
+    <color name="lost_color">#C62828</color>
+    <color name="found_color">#2E7D32</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#5D4037</color>
+    <color name="divider_color">#E0E0E0</color>
+
+    <!-- Standard -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Navigation -->
+    <color name="nav_selected">#E87722</color>
+    <color name="nav_unselected">#9E9E9E</color>
+
+    <!-- Material defaults -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+</resources>
